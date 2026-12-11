@@ -233,6 +233,88 @@ body {
   font-weight: 700;
 }
 
+.contact {
+  display: grid;
+  gap: 1.5rem;
+  padding: 3.5rem 1.25rem;
+}
+
+.contact h2 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(2.25rem, 9vw, 4.5rem);
+  line-height: 1.1;
+}
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.contact-details {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-details li {
+  line-height: 1.6;
+}
+
+.contact-details li > span {
+  font-weight: 700;
+}
+
+.contact-details a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-right: 0.75rem;
+  color: var(--color-burgundy);
+}
+
+.whatsapp-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.75rem 1.25rem;
+  border-radius: 6px;
+  background-color: var(--color-burgundy);
+  color: var(--color-cream);
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.whatsapp-button:hover,
+.whatsapp-button:focus-visible {
+  background-color: #55202e;
+}
+
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 1.5rem 1.25rem;
+  background-color: var(--color-beige);
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--color-burgundy);
+}
+
 @media (min-width: 641px) {
   .about {
     gap: clamp(2.5rem, 5vw, 4.5rem);
@@ -260,6 +342,17 @@ body {
     padding: clamp(5rem, 9vw, 8rem) clamp(1.25rem, 7vw, 7rem);
   }
 
+  .contact {
+    gap: 2rem;
+    padding: clamp(5rem, 9vw, 8rem) clamp(1.25rem, 7vw, 7rem);
+  }
+
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(200px, 0.45fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+  }
+
   .creations-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(1.25rem, 3vw, 2rem);
@@ -268,6 +361,13 @@ body {
   .services-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(1.25rem, 3vw, 2rem);
+  }
+
+  .site-footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem clamp(1.25rem, 7vw, 7rem);
   }
 }
 
