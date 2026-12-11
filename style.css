@@ -105,6 +105,64 @@ body {
   background-color: var(--color-beige);
 }
 
+.about {
+  display: grid;
+  gap: 2.5rem;
+  padding: 3.5rem 1.25rem;
+}
+
+.about h2 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(2.25rem, 9vw, 4.5rem);
+  line-height: 1.1;
+}
+
+.about-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.5rem;
+}
+
+.about-photo-placeholder {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  border-radius: 8px;
+  background-color: var(--color-beige);
+}
+
+.about-content {
+  max-width: 38rem;
+}
+
+.about-content p {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  line-height: 1.7;
+}
+
+.about-content p:last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 641px) {
+  .about {
+    gap: clamp(2.5rem, 5vw, 4.5rem);
+    padding: clamp(5rem, 9vw, 8rem) clamp(1.25rem, 7vw, 7rem);
+  }
+
+  .about-layout {
+    grid-template-columns: minmax(220px, 0.85fr) minmax(0, 1.15fr);
+    align-items: center;
+    gap: clamp(2.5rem, 7vw, 6rem);
+  }
+
+  .about-photo-placeholder {
+    aspect-ratio: 4 / 5;
+    max-height: 540px;
+  }
+}
+
 @media (max-width: 640px) {
   .site-header {
     flex-wrap: wrap;
