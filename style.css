@@ -98,11 +98,13 @@ body {
 }
 
 .hero-photo-placeholder {
+  display: block;
   width: 100%;
   aspect-ratio: 4 / 5;
   max-height: 540px;
   border-radius: 8px;
   background-color: var(--color-beige);
+  object-fit: cover;
 }
 
 .about {
@@ -125,10 +127,12 @@ body {
 }
 
 .about-photo-placeholder {
+  display: block;
   width: 100%;
   aspect-ratio: 5 / 4;
   border-radius: 8px;
   background-color: var(--color-beige);
+  object-fit: cover;
 }
 
 .about-content {
@@ -178,9 +182,12 @@ body {
 }
 
 .creation-photo {
+  display: block;
+  width: 100%;
   aspect-ratio: 4 / 3;
   background-color: var(--color-beige);
   border-bottom: 1px solid var(--color-cream);
+  object-fit: cover;
 }
 
 .creation-card h3 {
@@ -299,26 +306,48 @@ body {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 0.5rem;
-  padding: 1.5rem 1.25rem;
-  background-color: var(--color-beige);
+  gap: 0.75rem;
+  padding: 1.5rem clamp(1.25rem, 7vw, 7rem);
+  border-top: 4px solid var(--color-beige);
+  background-color: var(--color-burgundy);
+  color: var(--color-cream);
 }
 
 .site-footer p {
   margin: 0;
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
 }
 
 .site-footer a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  color: var(--color-burgundy);
+  color: var(--color-cream);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+.site-footer a:focus-visible {
+  outline: 2px solid var(--color-cream);
+  outline-offset: 3px;
 }
 
 @media (min-width: 641px) {
   .about {
     gap: clamp(2.5rem, 5vw, 4.5rem);
     padding: clamp(5rem, 9vw, 8rem) clamp(1.25rem, 7vw, 7rem);
+  }
+
+  .site-footer {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
   }
 
   .about-layout {
@@ -361,13 +390,6 @@ body {
   .services-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: clamp(1.25rem, 3vw, 2rem);
-  }
-
-  .site-footer {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1.5rem clamp(1.25rem, 7vw, 7rem);
   }
 }
 
