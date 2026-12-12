@@ -6,6 +6,14 @@
   --font-body: Arial, Helvetica, sans-serif;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+section[id] {
+  scroll-margin-top: 1.5rem;
+}
+
 body {
   margin: 0;
   background-color: var(--color-cream);
